@@ -6,7 +6,7 @@ Installations are recorded by pip; this does not establish a universal hash-lock
 
 ## Local preparation preflight
 
-[Local preflight record](../evidence/local-preflight.json) reports actual execution before repository creation. The steel preflight used the available Pillow 12.3.0 rather than the pinned standalone Pillow 13.0.0; exact dependency, lint, coverage and independent workflow verification remain separate. The retail sample uses only the Python standard library.
+[Local preflight record](../evidence/local-preflight.json) reports actual execution before repository creation. The preflight used only Python standard-library runtime modules. The recorded standalone workflow additionally checked the pinned verification tooling, lint, coverage and exact fixture outputs in two Python environments.
 
 ## First independent CI baseline
 

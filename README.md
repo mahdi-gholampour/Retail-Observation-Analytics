@@ -8,6 +8,8 @@ Turn detection records from a single image into traceable product counts and an 
 
 [Design decisions](docs/design.md) · [Input example](examples/observation.json) · [Expected JSON](examples/expected-report.json) · [Review CSV](examples/expected-review.csv)
 
+[Engineering portfolio](https://github.com/mahdi-gholampour) · [Case study](docs/case-study.md)
+
 ## Standalone verification — recorded baseline
 
 **29 tests per Python 3.11 / 3.12 environment · 99.21% combined line/branch coverage · exact JSON/CSV fixture checks.** [Successful run](https://github.com/mahdi-gholampour/Retail-Observation-Analytics/actions/runs/47334645622) · [Structured verification](evidence/standalone-verification.json).
@@ -97,4 +99,4 @@ This public sample is a separately engineered, AI-assisted extension of the orig
 
 This repository is prepared from the already-public parent snapshot, preserving the application, original test code, fixtures and recorded evidence. Repository-specific documentation and CI are adapted for independent use. Historical measurements apply only to their cited original runs. The first standalone run is now recorded above; future changes require their own verification.
 
-[Return to engineering portfolio](https://github.com/mahdi-gholampour) · [Connected industrial workflow](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/238effb3b9df82210648e4bb39f7e52bd52afd45/docs/inspection-to-incident.md)
+The parent [reviewer guide](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/main/docs/reviewer-guide.md) runs this analytics fixture alongside the connected steel/quality workflow. Retail is a separate business example; it has no runtime dependency on those applications and does not simulate their factory integration.
