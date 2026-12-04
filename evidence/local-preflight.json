@@ -1,0 +1,11 @@
+{
+  "source_commit": "238effb3b9df82210648e4bb39f7e52bd52afd45",
+  "environment_python": "3.13.5",
+  "tests_passed": 29,
+  "local_preflight": "success",
+  "standalone_github_ci": "not_run_repository_not_created",
+  "json_fixture_match": true,
+  "csv_fixture_byte_match": true,
+  "runtime_versions": {},
+  "scope": "Local smoke and regression tests in available review environment. No claim of production validation, exact pinned CI environment, or owner-independent execution."
+}

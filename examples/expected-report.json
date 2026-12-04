@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "observation_id": "synthetic-shelf-001",
+  "frame": {
+    "width": 640,
+    "height": 480
+  },
+  "settings": {
+    "confidence": 0.25,
+    "iou_threshold": 0.85,
+    "overlap_mode": "same-product"
+  },
+  "summary": {
+    "input_detections": 6,
+    "below_confidence": 1,
+    "overlap_suppressed": 1,
+    "retained_detections": 4,
+    "review_required_products": 3
+  },
+  "product_counts": {
+    "drink": 1,
+    "snack": 2,
+    "unlisted-item": 1
+  },
+  "category_counts": {
+    "drinks": 1,
+    "other": 1,
+    "snacks": 2
+  },
+  "inventory_review": [
+    {
+      "product": "drink",
+      "category": "drinks",
+      "observed_count": 1,
+      "expected": 5,
+      "minimum": 1,
+      "status": "within_reference_observed",
+      "review_required": false
+    },
+    {
+      "product": "food",
+      "category": "food",
+      "observed_count": 0,
+      "expected": 8,
+      "minimum": 2,
+      "status": "not_observed",
+      "review_required": true
+    },
+    {
+      "product": "snack",
+      "category": "snacks",
+      "observed_count": 2,
+      "expected": 10,
+      "minimum": 3,
+      "status": "below_minimum_observed",
+      "review_required": true
+    },
+    {
+      "product": "unlisted-item",
+      "category": "other",
+      "observed_count": 1,
+      "expected": null,
+      "minimum": null,
+      "status": "unlisted_observed",
+      "review_required": true
+    }
+  ],
+  "detection_audit": [
+    {
+      "detection_id": "d01",
+      "product": "snack",
+      "category": "snacks",
+      "confidence": 0.91,
+      "box": [
+        0,
+        0,
+        100,
+        100
+      ],
+      "decision": "retained",
+      "duplicate_of": null
+    },
+    {
+      "detection_id": "d02",
+      "product": "snack",
+      "category": "snacks",
+      "confidence": 0.48,
+      "box": [
+        1,
+        1,
+        101,
+        101
+      ],
+      "decision": "overlap_suppressed",
+      "duplicate_of": "d01"
+    },
+    {
+      "detection_id": "d03",
+      "product": "snack",
+      "category": "snacks",
+      "confidence": 0.88,
+      "box": [
+        130,
+        0,
+        230,
+        100
+      ],
+      "decision": "retained",
+      "duplicate_of": null
+    },
+    {
+      "detection_id": "d04",
+      "product": "drink",
+      "category": "drinks",
+      "confidence": 0.93,
+      "box": [
+        0,
+        140,
+        100,
+        240
+      ],
+      "decision": "retained",
+      "duplicate_of": null
+    },
+    {
+      "detection_id": "d05",
+      "product": "food",
+      "category": "food",
+      "confidence": 0.1,
+      "box": [
+        130,
+        140,
+        230,
+        240
+      ],
+      "decision": "below_confidence",
+      "duplicate_of": null
+    },
+    {
+      "detection_id": "d06",
+      "product": "unlisted-item",
+      "category": "other",
+      "confidence": 0.83,
+      "box": [
+        300,
+        0,
+        400,
+        100
+      ],
+      "decision": "retained",
+      "duplicate_of": null
+    }
+  ],
+  "evidence_scope": "Image observations only; confirm physical inventory independently."
+}

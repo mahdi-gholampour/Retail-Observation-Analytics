@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "observation_id": "synthetic-shelf-001",
+  "frame": {
+    "width": 640,
+    "height": 480
+  },
+  "detections": [
+    {
+      "detection_id": "d01",
+      "product": "snack",
+      "category": "snacks",
+      "confidence": 0.91,
+      "box": [
+        0,
+        0,
+        100,
+        100
+      ]
+    },
+    {
+      "detection_id": "d02",
+      "product": "snack",
+      "category": "snacks",
+      "confidence": 0.48,
+      "box": [
+        1,
+        1,
+        101,
+        101
+      ]
+    },
+    {
+      "detection_id": "d03",
+      "product": "snack",
+      "category": "snacks",
+      "confidence": 0.88,
+      "box": [
+        130,
+        0,
+        230,
+        100
+      ]
+    },
+    {
+      "detection_id": "d04",
+      "product": "drink",
+      "category": "drinks",
+      "confidence": 0.93,
+      "box": [
+        0,
+        140,
+        100,
+        240
+      ]
+    },
+    {
+      "detection_id": "d05",
+      "product": "food",
+      "category": "food",
+      "confidence": 0.1,
+      "box": [
+        130,
+        140,
+        230,
+        240
+      ]
+    },
+    {
+      "detection_id": "d06",
+      "product": "unlisted-item",
+      "category": "other",
+      "confidence": 0.83,
+      "box": [
+        300,
+        0,
+        400,
+        100
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "product": "snack",
+      "category": "snacks",
+      "expected": 10,
+      "minimum": 3
+    },
+    {
+      "product": "drink",
+      "category": "drinks",
+      "expected": 5,
+      "minimum": 1
+    },
+    {
+      "product": "food",
+      "category": "food",
+      "expected": 8,
+      "minimum": 2
+    }
+  ]
+}

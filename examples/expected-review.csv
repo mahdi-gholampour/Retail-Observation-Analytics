@@ -1,0 +1,4 @@
+product,category,observed_count,expected,minimum,status,review_required
+food,food,0,8,2,not_observed,true
+snack,snacks,2,10,3,below_minimum_observed,true
+unlisted-item,other,1,,,unlisted_observed,true

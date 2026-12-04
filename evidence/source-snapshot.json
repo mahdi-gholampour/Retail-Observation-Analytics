@@ -1,0 +1,24 @@
+{
+  "fixed_evidence_sha256": {
+    "examples/expected-report.json": "6442e0d4306b4f5496377252a037511ba18e520a1d27730b768cb6a5b1964f86",
+    "examples/expected-review.csv": "d28f90590e97961bb6382ea66e13fa3ac5733bf608e0892f75a9fc41fb2420ae",
+    "examples/observation.json": "b829fae02fb596359eace7acaa2fa5e87b6a7707918cba80e7291bf84ac420a7"
+  },
+  "scope": "AI-assisted public sample; original restricted research excluded; standalone CI not yet executed.",
+  "source_commit": "238effb3b9df82210648e4bb39f7e52bd52afd45",
+  "source_commit_basis": "GitHub archive comment, parent compare confirmed only profile files changed",
+  "source_directory": "public-projects/retail-observation-analytics",
+  "source_repository": "mahdi-gholampour/mahdi-gholampour",
+  "unchanged_import_sha256": {
+    "docs/design.md": "b5e7abbb1a1b75cd84ae8c94d6e539fd31c29928e70cac5c783f08d1b99b1d8e",
+    "examples/expected-report.json": "6442e0d4306b4f5496377252a037511ba18e520a1d27730b768cb6a5b1964f86",
+    "examples/expected-review.csv": "d28f90590e97961bb6382ea66e13fa3ac5733bf608e0892f75a9fc41fb2420ae",
+    "examples/observation.json": "b829fae02fb596359eace7acaa2fa5e87b6a7707918cba80e7291bf84ac420a7",
+    "inventory_analytics/__init__.py": "398997bbb554bd78b35b4f8331c53069bcc23a311c8d11b2c8b5801dedee7b4b",
+    "inventory_analytics/__main__.py": "d95d19eef55f4c45336aec65608f5e25a11bf47d290556006858c94d838b0e42",
+    "inventory_analytics/core.py": "72df09347c0f58ce4320f308346d2a653fac87ceb65249c6103fed37c602e9ec",
+    "requirements.txt": "7a679ff3e0dee7d19e2010acd2e833be219945b338c47ae54f0a30ee28eabb93",
+    "tests/test_analytics.py": "7c358f1661299885c5682675093983188963f04657c9e4b05ccf29d878ed6202",
+    "tests/test_cli.py": "e203a216f3c6cad8e46c07a1d81a70094b090254fc571018946e478d75814b61"
+  }
+}
