@@ -1,0 +1,31 @@
+{
+  "source_commit": "13334409342b4e9ce0d9dcda803d5b024ac40736",
+  "run_id": 47334645622,
+  "conclusion": "success",
+  "python": {
+    "3.11": {
+      "job_id": 145046812151,
+      "artifact_id": 15841036718,
+      "tests": 29,
+      "coverage_percent": 99.2094861660079
+    },
+    "3.12": {
+      "job_id": 145046811730,
+      "artifact_id": 15840742067,
+      "tests": 29,
+      "coverage_percent": 99.2094861660079
+    }
+  },
+  "json_fixture_semantic_match": true,
+  "csv_fixture_byte_match": true,
+  "runtime_third_party_dependencies": 0,
+  "evidence": {
+    "job_id": 145046812234,
+    "local_paths_checked": 18,
+    "fixed_evidence_hashes": 3,
+    "utf8_history_blobs_checked": 26,
+    "binary_blobs_skipped": 0,
+    "selected_credential_matches": 0
+  },
+  "scope": "Recorded standalone import run; actual synthetic examples and software checks only, no production or independent personal proficiency claim."
+}

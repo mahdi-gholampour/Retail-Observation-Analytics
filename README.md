@@ -8,6 +8,12 @@ Turn detection records from a single image into traceable product counts and an 
 
 [Design decisions](docs/design.md) · [Input example](examples/observation.json) · [Expected JSON](examples/expected-report.json) · [Review CSV](examples/expected-review.csv)
 
+## Standalone verification — recorded baseline
+
+**29 tests per Python 3.11 / 3.12 environment · 99.21% combined line/branch coverage · exact JSON/CSV fixture checks.** [Successful run](https://github.com/mahdi-gholampour/Retail-Observation-Analytics/actions/runs/47334645622) · [Structured verification](evidence/standalone-verification.json).
+
+Both downloaded artifacts were inspected. The generated JSON matches the committed fixture semantically and the review CSV matches byte-for-byte in both environments. No third-party runtime dependency is required; the installed tooling is only coverage and Ruff. Evidence verification checked 18 local paths and three fixture digests. These are software-contract results on fictional observations, not physical inventory accuracy.
+
 ## Engineering highlights
 
 - Explicit, versioned input contract with bounded file/row sizes, unique identifiers, consistent categories and pixel-box validation.
@@ -89,4 +95,6 @@ This public sample is a separately engineered, AI-assisted extension of the orig
 
 [Case study](docs/case-study.md) · [Verification protocol](docs/verification.md) · [Source snapshot](evidence/source-snapshot.json)
 
-This repository is prepared from the already-public parent snapshot, preserving the application, original test code, fixtures and recorded evidence. Repository-specific documentation and CI are adapted for independent use. Historical measurements apply only to their cited original runs. Standalone GitHub Actions results must be verified separately.
+This repository is prepared from the already-public parent snapshot, preserving the application, original test code, fixtures and recorded evidence. Repository-specific documentation and CI are adapted for independent use. Historical measurements apply only to their cited original runs. The first standalone run is now recorded above; future changes require their own verification.
+
+[Return to engineering portfolio](https://github.com/mahdi-gholampour) · [Connected industrial workflow](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/238effb3b9df82210648e4bb39f7e52bd52afd45/docs/inspection-to-incident.md)
