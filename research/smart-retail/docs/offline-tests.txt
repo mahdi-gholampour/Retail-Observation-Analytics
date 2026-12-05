@@ -1,0 +1,20 @@
+test_confidence (test_retail.RetailTests.test_confidence) ... ok
+test_cross_class_duplicate (test_retail.RetailTests.test_cross_class_duplicate) ... ok
+test_deterministic (test_retail.RetailTests.test_deterministic) ... ok
+test_disabled_suppression (test_retail.RetailTests.test_disabled_suppression) ... ok
+test_empty (test_retail.RetailTests.test_empty) ... ok
+test_invalid_detection (test_retail.RetailTests.test_invalid_detection) ... ok
+test_invalid_thresholds (test_retail.RetailTests.test_invalid_thresholds) ... ok
+test_inventory_validation (test_retail.RetailTests.test_inventory_validation) ... ok
+test_iou (test_retail.RetailTests.test_iou) ... ok
+test_nearby_distinct (test_retail.RetailTests.test_nearby_distinct) ... ok
+test_product_and_category_counts (test_retail.RetailTests.test_product_and_category_counts) ... ok
+test_recommendation (test_retail.RetailTests.test_recommendation) ... ok
+test_stock_threshold (test_retail.RetailTests.test_stock_threshold) ... ok
+test_unknown_category (test_retail.RetailTests.test_unknown_category) ... ok
+test_zero_observation_not_empty_claim (test_retail.RetailTests.test_zero_observation_not_empty_claim) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK
