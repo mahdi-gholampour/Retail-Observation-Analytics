@@ -1,0 +1,14 @@
+{
+  "detections": [
+    {"product":"sample_snack","category":"snacks","confidence":0.91,"box":[0,0,100,100]},
+    {"product":"sample_drink","category":"drinks","confidence":0.48,"box":[1,1,101,101]},
+    {"product":"sample_snack","category":"snacks","confidence":0.88,"box":[130,0,230,100]},
+    {"product":"sample_drink","category":"drinks","confidence":0.93,"box":[0,140,100,240]},
+    {"product":"sample_food","category":"food","confidence":0.1,"box":[130,140,230,240]}
+  ],
+  "inventory": [
+    {"product":"sample_snack","expected":10,"minimum":3},
+    {"product":"sample_drink","expected":5,"minimum":1},
+    {"product":"sample_food","expected":8,"minimum":2}
+  ]
+}
