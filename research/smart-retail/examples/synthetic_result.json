@@ -1,0 +1,61 @@
+{
+  "input_detections": 5,
+  "below_confidence": 1,
+  "overlap_suppressed": 0,
+  "retained_detections": 4,
+  "product_counts": {
+    "sample_drink": 2,
+    "sample_snack": 2
+  },
+  "category_counts": {
+    "drinks": 2,
+    "snacks": 2
+  },
+  "shelf": [
+    {
+      "product": "sample_snack",
+      "detected_count": 2,
+      "expected": 10,
+      "minimum": 3,
+      "status": "below_minimum_observed",
+      "review_required": true,
+      "overlap_review_required": true
+    },
+    {
+      "product": "sample_drink",
+      "detected_count": 2,
+      "expected": 5,
+      "minimum": 1,
+      "status": "minimum_met_observed",
+      "review_required": true,
+      "overlap_review_required": true
+    },
+    {
+      "product": "sample_food",
+      "detected_count": 0,
+      "expected": 8,
+      "minimum": 2,
+      "status": "not_observed",
+      "review_required": true,
+      "overlap_review_required": false
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "drinks",
+      "message": "Consider a complementary snack."
+    },
+    {
+      "category": "snacks",
+      "message": "Consider a complementary beverage."
+    }
+  ],
+  "evidence_scope": "Detection-derived observations; confirm against physical inventory.",
+  "overlap_mode": "same-product",
+  "ambiguous_product_pairs": [
+    [
+      "sample_drink",
+      "sample_snack"
+    ]
+  ]
+}

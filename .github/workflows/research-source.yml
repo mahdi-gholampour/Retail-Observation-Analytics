@@ -1,0 +1,29 @@
+name: Verify Smart Retail research source
+'on':
+  push:
+    branches:
+    - main
+  pull_request: {}
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    defaults:
+      run:
+        working-directory: research/smart-retail
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        persist-credentials: false
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+      with:
+        python-version: '3.12'
+    - name: Verify original processing and inventory review
+      run: python -m unittest discover -s tests -v
+    - name: Check reproducible fixture report
+      run: 'python src/retail.py examples/synthetic_basket.json > "$RUNNER_TEMP/smart-retail.json"
+
+        python -c "import json, os; from pathlib import Path; run=Path(os.environ[''RUNNER_TEMP''])/''smart-retail.json'';
+        assert json.loads(run.read_text()) == json.loads(Path(''examples/synthetic_result.json'').read_text())"'
